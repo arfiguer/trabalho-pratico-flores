@@ -1,0 +1,100 @@
+*{
+    padding: 5px;
+    margin-left: 5px;
+    margin-right: 5px;
+    margin-top: 0;
+}
+
+body{
+    background-color: grey;
+}
+
+.topo{
+    text-align: center;
+    p{
+    font-size: 20px;
+}
+    h3{
+    font-size: 40px;
+}
+    h1{
+    color: rgba(241, 12, 12, 0.849);
+    font-size: 100px;
+    background-color: black;
+}
+
+}
+#foto{
+    border: 10px double white;
+}
+
+.services{
+    border: 1px solid black;
+    text-align: left;
+    h2{
+        font-size: 30px;
+    }
+    li{
+        font-size: 18px;
+        margin-left: 10px;
+    }
+
+}
+
+
+.motivos{
+    border: 1px solid black;
+    text-align: left;
+    h2{
+        font-size: 30px;
+    }
+    li{
+        font-size: 20px;
+        margin-left: 10px;
+    }
+
+}
+
+.valores{
+    border: 1px solid black;
+    h2{
+        font-size: 30px;
+    }
+    table{
+        margin-bottom: 10px;
+        padding: 0;
+        border: 1px solid red;
+    }
+    th{
+        border:1px solid red ;
+    }
+    td{
+        border:1px solid red ;
+    }
+
+}
+
+.linke{
+    text-align: left;
+    border: 1px solid black;
+    h2{
+        font-size: 30px;
+        margin-bottom: 0;
+    }
+    a{
+        color: red;
+    }
+
+}
+
+.atendimento{
+    background-color: red;
+    text-align: left;
+    border: 1px solid black;
+    h2{
+        font-size: 30px;
+    }
+    label{
+        font-size: 20px;
+    }
+}
